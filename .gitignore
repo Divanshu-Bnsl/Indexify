@@ -1,0 +1,6 @@
+*.exe
+*.o
+*.obj
+build/
+cmake-build-*/
+.vscode/*.code-workspace

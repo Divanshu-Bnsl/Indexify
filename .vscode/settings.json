@@ -1,0 +1,7 @@
+{
+  "code-runner.runInTerminal": true,
+  "code-runner.fileDirectoryAsCwd": true,
+  "code-runner.executorMap": {
+    "cpp": "$env:Path = 'C:\\msys64\\ucrt64\\bin;C:\\msys64\\usr\\bin;' + $env:Path ; cd $workspaceRoot ; C:\\msys64\\ucrt64\\bin\\g++.exe -std=gnu++17 -O2 -Wall -Wextra -pedantic main.cpp indexer.cpp -o file_indexer.exe -pthread ; if ($LASTEXITCODE -eq 0) { .\\file_indexer.exe }"
+  }
+}
